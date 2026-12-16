@@ -9,6 +9,11 @@
 
 When teaching or presenting in **Fullscreen PowerPoint / PDF**, it is easy to miss that your internet connection dropped, your Windows microphone is muted, your audio is clipping, your screen share stopped unexpectedly, or your laptop charger came unplugged. ClassGuard floats unobtrusively above fullscreen slides—without stealing keyboard or mouse focus—and alerts you the instant something goes wrong.
 
+### Direct Download (Windows 10 / 11)
+
+[![Download Installer](https://img.shields.io/badge/⬇_Download_Installer-ClassGuard__Setup.exe-22c55e?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/NimaDousti/ClassGuard/releases/download/v1.0.0/ClassGuard_Setup.exe)
+[![Download Portable](https://img.shields.io/badge/⬇_Portable_EXE-ClassGuard.exe-0ea5e9?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/NimaDousti/ClassGuard/releases/download/v1.0.0/ClassGuard.exe)
+
 ---
 
 ## Key Features
@@ -45,12 +50,12 @@ When teaching or presenting in **Fullscreen PowerPoint / PDF**, it is easy to mi
 
 ## Installation
 
-### Option 1: Windows Installer / Portable EXE (Recommended)
+### Option 1: Direct Download for Windows (Recommended)
 
-Download the latest release from the [**Releases**](../../releases) page:
+Click below to download directly (or view all versions on the [**Releases**](https://github.com/NimaDousti/ClassGuard/releases) page):
 
-- **`ClassGuard_Setup.exe`** — Guided installer with options for Desktop shortcut, Start Menu shortcut, Launch at Windows startup, and standard Windows Settings / Control Panel uninstallation.
-- **`ClassGuard.exe`** — Standalone portable executable (no installation or Python required).
+- [**Download `ClassGuard_Setup.exe` (Windows Installer — Recommended)**](https://github.com/NimaDousti/ClassGuard/releases/download/v1.0.0/ClassGuard_Setup.exe) — Guided installer with options for Desktop shortcut, Start Menu shortcut, Launch at Windows startup, and standard Windows Settings / Control Panel uninstallation.
+- [**Download `ClassGuard.exe` (Portable Executable)**](https://github.com/NimaDousti/ClassGuard/releases/download/v1.0.0/ClassGuard.exe) — Standalone portable executable (no installation or Python required).
 
 ### Option 2: Run from Source
 
